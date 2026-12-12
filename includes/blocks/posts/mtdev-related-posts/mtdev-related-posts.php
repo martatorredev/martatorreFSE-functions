@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Bloque de posts relacionados
- * Author:      EliezerSPP
+ * Author:      Marta Torre
  */
 
 function mtdev_related_posts_block_init() {

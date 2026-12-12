@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Bloque de categorias proyectos
- * Author:      EliezerSPP
+ * Author:      Marta Torre
  */
 
 function mtdev_post_time_to_read_block_init() {

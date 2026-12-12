@@ -2,7 +2,7 @@
 	"name":"mtdev-latest-posts",
 	"version":"1.0.0",
 	"description":"Bloque de ultimos posts",
-	"author":"EliezerSPP",
+	"author":"Marta Torre",
 	"main":"build/index.js",
 	"scripts":{
     "build": "wp-scripts build --webpack-copy-php",

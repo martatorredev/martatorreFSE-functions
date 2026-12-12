@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Bloque de gráfica de rendimiento
- * Author:      EliezerSPP
+ * Author:      Marta Torre
  */
 
 function mtdev_performance_chart_block_init() {

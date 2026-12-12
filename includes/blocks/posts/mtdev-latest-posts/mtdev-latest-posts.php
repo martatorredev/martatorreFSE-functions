@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Bloque de ultimos posts
- * Author:      EliezerSPP
+ * Author:      Marta Torre
  */
 
 function mtdev_lastest_posts_block_init() {

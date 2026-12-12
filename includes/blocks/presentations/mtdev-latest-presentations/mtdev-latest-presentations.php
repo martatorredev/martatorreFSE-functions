@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Bloque de ponencias
- * Author:      EliezerSPP
+ * Author:      Marta Torre
  */
 
 function mtdev_latest_presentations_block_init() {

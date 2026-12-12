@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Bloque de testimonios
- * Author:      EliezerSPP
+ * Author:      Marta Torre
  */
 
 function mtdev_testimonials_block_init() {

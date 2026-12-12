@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Bloque de timeline
- * Author:      EliezerSPP
+ * Author:      Marta Torre
  */
 
 function mtdev_timeline_block_init() {

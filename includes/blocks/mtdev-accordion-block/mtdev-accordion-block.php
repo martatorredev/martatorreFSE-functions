@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Bloque de acordeon
- * Author:      EliezerSPP
+ * Author:      Marta Torre
  */
 
 function mtdev_accordion_block_init() {

@@ -2,7 +2,7 @@
   "name": "mtdev-post-time-to-read",
   "version": "1.0.0",
   "description": "Bloque para mostrar el tiempo de lectura de un post",
-  "author": "EliezerSPP",
+  "author": "Marta Torre",
   "main": "build/index.js",
   "scripts": {
     "build": "wp-scripts build --webpack-copy-php",

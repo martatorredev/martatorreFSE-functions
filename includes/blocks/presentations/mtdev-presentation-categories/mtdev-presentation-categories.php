@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Bloque de categorias de ponencias
- * Author:      EliezerSPP
+ * Author:      Marta Torre
  */
 
 function mtdev_presentations_categories_block_init() {

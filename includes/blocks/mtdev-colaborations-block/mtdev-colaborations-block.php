@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Bloque de colaboraciones
- * Author:      EliezerSPP
+ * Author:      Marta Torre
  */
 
 function mtdev_colaborations_block_init() {

@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Bloque de informacion del proyecto
- * Author:      EliezerSPP
+ * Author:      Marta Torre
  */
 
 function mtdev_project_info_block_init() {
