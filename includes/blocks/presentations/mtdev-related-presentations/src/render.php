@@ -33,7 +33,7 @@ if ( $related->have_posts() ) {
     $related->the_post();
     ?>
     <article class="mtdev-related-presentations-item">
-      <a class="mtdev-related-presentations-item__link" href="<?php the_permalink(); ?>">Ver ponencias</a>
+      <a class="mtdev-related-presentations-item__link" href="<?php the_permalink(); ?>" aria-label="Ver ponencias: <?php the_title_attribute(); ?>">Ver ponencias</a>
 
       <div class="mtdev-related-presentations-item__header">
         <div class="mtdev-related-presentations-item__thumbnail">

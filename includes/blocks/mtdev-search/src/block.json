@@ -1,0 +1,41 @@
+{
+  "apiVersion": 3,
+  "name": "mtdev/search",
+  "title": "Busqueda",
+  "category": "widgets",
+  "icon": "search",
+  "supports": {
+    "align": false,
+    "html": false
+  },
+  "attributes": {
+    "preset": {
+      "type": "string",
+      "default": ""
+    },
+    "searchUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "queryParam": {
+      "type": "string",
+      "default": "s"
+    },
+    "openInNewTab": {
+      "type": "boolean",
+      "default": false
+    },
+    "label": {
+      "type": "string",
+      "default": "Buscador"
+    },
+    "placeholder": {
+      "type": "string",
+      "default": "Buscar..."
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./style-index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php"
+}

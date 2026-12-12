@@ -1,5 +1,6 @@
 <?php
 require_once MTDEV_EXTRAS_PLUGIN_PATH . '/includes/blocks/mtdev-hero-banner/mtdev-hero-banner.php';
+require_once MTDEV_EXTRAS_PLUGIN_PATH . '/includes/blocks/mtdev-search/mtdev-search.php';
 require_once MTDEV_EXTRAS_PLUGIN_PATH . '/includes/blocks/mtdev-testimonials-block/mtdev-testimonials-block.php';
 require_once MTDEV_EXTRAS_PLUGIN_PATH . '/includes/blocks/mtdev-colaborations-block/mtdev-colaborations-block.php';
 require_once MTDEV_EXTRAS_PLUGIN_PATH . '/includes/blocks/mtdev-accordion-block/mtdev-accordion-block.php';
@@ -17,3 +18,6 @@ require_once MTDEV_EXTRAS_PLUGIN_PATH . '/includes/blocks/presentations/mtdev-re
 require_once MTDEV_EXTRAS_PLUGIN_PATH . '/includes/blocks/presentations/mtdev-latest-presentations/mtdev-latest-presentations.php';
 require_once MTDEV_EXTRAS_PLUGIN_PATH . '/includes/blocks/presentations/mtdev-presentation-info/mtdev-presentation-info.php';
 require_once MTDEV_EXTRAS_PLUGIN_PATH . '/includes/blocks/presentations/mtdev-presentation-categories/mtdev-presentation-categories.php';
+
+// Format types
+require_once MTDEV_EXTRAS_PLUGIN_PATH . '/includes/blocks/mtdev-sr-only-format/mtdev-sr-only-format.php';

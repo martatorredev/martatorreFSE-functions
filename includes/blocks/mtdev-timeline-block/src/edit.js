@@ -1,14 +1,15 @@
-import { useBlockProps, RichText } from '@wordpress/block-editor'
+import { useBlockProps, RichText, BlockControls } from '@wordpress/block-editor'
 import { useAutoAnimate } from '@formkit/auto-animate/react'
 import { nanoid } from 'nanoid'
 import { Arrow } from './assets/arrow'
 import { Cross } from './assets/cross'
 
+import HeadingLevelDropdown from './heading-level-dropdown'
 import './editor.scss'
 import { Plus } from './assets/plus'
 
 const Edit = ({ attributes, setAttributes }) => {
-  const { data } = attributes
+  const { data, titleLevel = 5 } = attributes
   const [parent, enableAnimation] = useAutoAnimate()
 
   const updateItem = (uuid, newValue) => {
@@ -62,7 +63,14 @@ const Edit = ({ attributes, setAttributes }) => {
   }
 
   return (
-    <div {...useBlockProps()}>
+    <>
+      <BlockControls group='block'>
+        <HeadingLevelDropdown
+          value={titleLevel}
+          onChange={titleLevel => setAttributes({ titleLevel })}
+        />
+      </BlockControls>
+      <div {...useBlockProps()}>
       <section className='mtdev-timeline' ref={parent}>
         {
           data.map((item, index) => {
@@ -72,7 +80,7 @@ const Edit = ({ attributes, setAttributes }) => {
             return (
               <article className='mtdev-timeline-item' key={item.uuid}>
                 <RichText
-                  tagName='h5'
+                  tagName={`h${titleLevel}`}
                   className='mtdev-timeline-item__title'
                   placeholder='Escribe el titulo aqui…'
                   value={item.title}
@@ -112,7 +120,8 @@ const Edit = ({ attributes, setAttributes }) => {
           <Plus />
         </button>
       </section>
-    </div>
+      </div>
+    </>
   )
 }
 

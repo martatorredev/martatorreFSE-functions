@@ -1,0 +1,40 @@
+.block-editor-rich-text__editable .is-visually-hidden,
+.editor-styles-wrapper .is-visually-hidden {
+    clip: auto;
+    clip-path: none;
+    height: auto;
+    margin: 0;
+    overflow: visible;
+    position: relative;
+    width: auto;
+}
+
+.is-selected .is-visually-hidden {
+    isolation: isolate;
+    outline: 3px solid var(--wp--preset--color--mt-yellow);
+    outline-offset: 0;
+
+    &::after {
+        background: var(--wp--preset--color--mt-yellow);
+        border-radius: 2px;
+        color: var(--wp--preset--color--mt-dark-blue);
+        content: "*  Visualmente oculto (Solo SR)";
+        font-family: var(--wp--preset--font-family--space-grotesk);
+        font-size: .75em;
+        font-weight: bolder;
+        inset-block-end: 100%;
+        inset-inline-start: -2px;
+        max-width: .5em;
+        overflow: hidden;
+        padding-inline: 4px;
+        pointer-events: none;
+        position: absolute;
+        transition: max-width .3s ease;
+        white-space: nowrap;
+    }
+
+    &:focus::after,
+    &:hover::after {
+        max-width: 30em;
+    }
+}

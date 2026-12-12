@@ -1,10 +1,10 @@
 {
-	"$schema": "https://schemas.wp.org/trunk/block.json",
-	"apiVersion": 3,
-	"name": "mtdev/timeline",
-	"title": "Timeline",
-	"category": "widgets",
-	"icon": "clock",
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "mtdev/timeline",
+  "title": "Timeline",
+  "category": "widgets",
+  "icon": "clock",
   "supports": {
     "align": false,
     "anchor": true,
@@ -30,11 +30,14 @@
           "content": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus culpa placeat qui molestias dolorem eius sed odio optio eligendi repudiandae?"
         }
       ]
+    },
+    "titleLevel": {
+      "type": "number",
+      "default": 5
     }
   },
-	"editorScript": "file:./index.js",
-	"editorStyle": "file:./index.css",
-	"style": "file:./style-index.css",
-	"viewScript": "file:./view.js"
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "viewScript": "file:./view.js"
 }
-

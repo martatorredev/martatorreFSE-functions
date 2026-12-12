@@ -21,3 +21,14 @@ function mtdev_matomo_analytics() {
 }
 
 add_action( 'wp_head', 'mtdev_matomo_analytics' );
+
+function mtdev_a11y_enqueue() {
+	wp_enqueue_script(
+		'mtdev-a11y',
+		MTDEV_EXTRAS_PLUGIN_URL . 'assets/a11y.js',
+		array(),
+		'1.0',
+		true
+	);
+}
+add_action( 'wp_enqueue_scripts', 'mtdev_a11y_enqueue' );
