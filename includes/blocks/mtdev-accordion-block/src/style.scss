@@ -86,3 +86,21 @@ $arrow-height: 0.5em;
 	border-top: 0;
 	overflow: auto;
 }
+
+/* Keyboard focus styles recovered from production. */
+.ui-accordion .ui-accordion-header:focus-visible {
+  background-color: rgba(0, 0, 0, 0.04);
+  box-shadow: inset 8px 0 0 0 currentColor;
+  outline: none;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ui-accordion .ui-accordion-header:focus-visible > :not(svg) {
+  transform: translateX(12px);
+}
+
+.ui-accordion .ui-accordion-header :not(svg) {
+  display: inline-block;
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+  vertical-align: middle;
+}

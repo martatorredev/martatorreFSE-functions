@@ -77,3 +77,10 @@
     }
   }
 }
+
+/* Responsive heading size recovered from production. */
+@media (max-width: 600px) {
+  .hero-banner .hero-banner__title {
+    font-size: 2.5rem;
+  }
+}
